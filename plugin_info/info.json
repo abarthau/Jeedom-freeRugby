@@ -1,0 +1,21 @@
+{
+  "id": "freeRugby",
+  "name": "Rugby en clair",
+  "description": {
+    "fr_FR": "Prévient quand un match de rugby est diffusé en clair sur une chaîne de la TNT française (France 2, France 3, France 4, TF1, M6, L'Équipe...) : prochain match, alerte avant le coup d'envoi et notifications, à partir du guide TV XMLTV gratuit.",
+    "en_US": "Notifies you when a rugby match is broadcast free-to-air on a French DTT channel (France 2, France 3, France 4, TF1, M6, L'Équipe...): next match, kick-off alert and notifications, from the free XMLTV TV guide."
+  },
+  "licence": "GPL",
+  "author": "abarthau",
+  "require": "4.2",
+  "category": "multimedia",
+  "language": ["fr_FR"],
+  "hasDependency": false,
+  "hasOwnDeamon": false,
+  "documentation": "https://abarthau.github.io/Jeedom-freeRugby/#language#/",
+  "changelog": "https://abarthau.github.io/Jeedom-freeRugby/#language#/changelog",
+  "documentation_beta": "https://abarthau.github.io/Jeedom-freeRugby/#language#/",
+  "changelog_beta": "https://abarthau.github.io/Jeedom-freeRugby/#language#/changelog",
+  "issue": "https://github.com/abarthau/Jeedom-freeRugby/issues",
+  "compatibility": ["miniplus", "smart", "rpi", "docker", "diy", "atlas", "luna"]
+}

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+  <channel id="France2.fr"><display-name>France 2</display-name></channel>
+  <channel id="France3.fr"><display-name>France 3</display-name></channel>
+  <channel id="France4.fr"><display-name>France 4</display-name></channel>
+  <channel id="LEquipe21.fr"><display-name>L'Equipe</display-name></channel>
+  <channel id="CanalPlus.fr"><display-name>Canal+</display-name></channel>
+  <programme start="20270206211000 +0100" stop="20270206231000 +0100" channel="France2.fr">
+    <title lang="fr">Tournoi des Six Nations</title>
+    <sub-title lang="fr">France / Irlande</sub-title>
+    <category lang="fr">Sport</category>
+    <live/>
+  </programme>
+  <programme start="20261219202000 +0100" stop="20261219202500 +0100" channel="France3.fr">
+    <title lang="fr">Rencontres à XV</title>
+    <desc lang="fr">Reportage autour du rugby amateur.</desc>
+    <category lang="fr">Magazine sportif</category>
+  </programme>
+  <programme start="20261220210500 +0100" stop="20261220230200 +0100" channel="CanalPlus.fr">
+    <title lang="fr">Rugby : Top 14 | Bordeaux-Bègles / Pau</title>
+    <category lang="fr">Rugby</category>
+  </programme>
+  <programme start="20261220202500 +0100" stop="20261220210100 +0100" channel="CanalPlus.fr">
+    <title lang="fr">Canal Rugby Club</title>
+    <category lang="fr">Sport</category>
+  </programme>
+  <programme start="20261221100000 +0100" stop="20261221120000 +0100" channel="France4.fr">
+    <title lang="fr">Rugby : Coupe du monde féminine | France - Angleterre</title>
+    <category lang="fr">Rugby</category>
+    <previously-shown/>
+  </programme>
+  <programme start="20261222140000 +0100" stop="20261222160000 +0100" channel="LEquipe21.fr">
+    <title lang="fr">Champions Cup</title>
+    <sub-title lang="fr">Toulouse - Leinster</sub-title>
+    <category lang="fr">Rugby</category>
+  </programme>
+  <programme start="20261227200500 +0100" stop="20261227211000 +0100" channel="France3.fr">
+    <title lang="fr">Stade 2</title>
+    <desc lang="fr">Du football, du rugby, du tennis.</desc>
+    <category lang="fr">Sport</category>
+  </programme>
+  <programme start="20261227210000 +0100" stop="20261227230000 +0100" channel="LEquipe21.fr">
+    <title lang="fr">Football : Ligue 1 | Paris SG / Marseille</title>
+    <category lang="fr">Football</category>
+  </programme>
+  <programme start="20261219183500 +0100" stop="20261219185300 +0100" channel="CanalPlus.fr">
+    <title lang="fr">Débrief Top 14</title>
+    <sub-title lang="fr">12e journée : Multiplex</sub-title>
+    <category lang="fr">Magazine sportif</category>
+  </programme>
+  <programme start="20261223170300 +0100" stop="20261223190500 +0100" channel="CanalPlus.fr">
+    <title lang="fr">Rugby : Rugby's Greatest Rivalry | Les meilleurs moments</title>
+    <category lang="fr">Rugby</category>
+  </programme>
+  <programme start="20261225205000 +0100" stop="20261225210000 +0100" channel="CanalPlus.fr">
+    <title lang="fr">Avant-match Pro D2</title>
+    <category lang="fr">Rugby</category>
+  </programme>
+  <programme start="20261228100000 +0100" stop="20261228113000 +0100" channel="France2.fr">
+    <title lang="fr">Résumé du Tournoi des Six Nations</title>
+    <category lang="fr">Sport</category>
+  </programme>
+  <programme start="20261227210500 +0100" stop="20261227230200 +0100" channel="France3.fr">
+    <title lang="fr">Toulouse / Toulon</title>
+    <sub-title lang="fr">Rugby. Top 14. 13e journée.</sub-title>
+    <category lang="fr">Sport</category>
+  </programme>
+  <programme start="20261226081100 +0100" stop="20261226090000 +0100" channel="France3.fr">
+    <title lang="fr">Les meilleurs moments</title>
+    <sub-title lang="fr">Rugby. Rugby's Greatest Rivalry.</sub-title>
+    <category lang="fr">Sport</category>
+  </programme>
+</tv>
