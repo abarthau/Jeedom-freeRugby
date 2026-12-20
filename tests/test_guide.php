@@ -38,11 +38,14 @@ check('matchs retenus (triés)', $titles, array(
     'France4.fr Rugby : Coupe du monde féminine | France - Angleterre',
     'LEquipe21.fr Champions Cup',
     'France3.fr Toulouse / Toulon',
+    'France4.fr Toulouse / Toulon',
     'France2.fr Tournoi des Six Nations',
 ));
 $byChannel = array();
 foreach ($guide['matches'] as $m) {
-    $byChannel[$m['channel']] = $m;
+    if (!isset($byChannel[$m['channel']])) {
+        $byChannel[$m['channel']] = $m;
+    }
 }
 check('Six Nations : affiche depuis le sous-titre', $byChannel['France2.fr']['fixture'], 'France / Irlande');
 check('Six Nations : compétition', $byChannel['France2.fr']['competition'], 'Tournoi des Six Nations');
@@ -55,6 +58,9 @@ check('France 4 : rediffusion', $byChannel['France4.fr']['rerun'], true);
 check('France 4 : pas une rediffusion en direct', $byChannel['France4.fr']['live'], false);
 check('Format sous-titre : compétition', $byChannel['France3.fr']['competition'], 'Top 14');
 check('Format sous-titre : affiche', $byChannel['France3.fr']['fixture'], 'Toulouse / Toulon');
+$last = $guide['matches'][count($guide['matches']) - 2];
+check('nouvelle diffusion de la même affiche = rediffusion', array($last['channel'], $last['rerun']), array('France4.fr', true));
+check('première diffusion pas rediffusion', $byChannel['France3.fr']['rerun'], false);
 check('Champions Cup : affiche', $byChannel['LEquipe21.fr']['fixture'], 'Toulouse - Leinster');
 
 echo "Règles\n";
@@ -65,6 +71,7 @@ check('football exclu', freeRugbyGuide::isRugbyMatch('Football : Ligue 1 | PSG /
 check('Coupe du monde de rugby (Sport)', freeRugbyGuide::isRugbyMatch('Coupe du monde de rugby', 'Nouvelle-Zélande / France', array('Sport')), true);
 check('Test-match sans catégorie', freeRugbyGuide::isRugbyMatch('Test-match : France / Afrique du Sud', '', array()), true);
 check('Rugby à XIII', freeRugbyGuide::isRugbyMatch('Rugby à XIII : Super League', 'Catalans Dragons / Wigan', array('Sport')), true);
+check('affiche sans numéro de journée', freeRugbyGuide::splitTitle('Rugby : Pro D2 | 14e journée : Nice / Oyonnax', ''), array('Pro D2', 'Nice / Oyonnax'));
 check('date XMLTV', freeRugbyGuide::parseDate('20261220210500 +0100'), 1797797100);
 
 echo $failures == 0 ? "\nTous les tests passent.\n" : "\n$failures test(s) en échec.\n";

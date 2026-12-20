@@ -70,4 +70,9 @@
     <sub-title lang="fr">Rugby. Rugby's Greatest Rivalry.</sub-title>
     <category lang="fr">Sport</category>
   </programme>
+  <programme start="20261228090000 +0100" stop="20261228110000 +0100" channel="France4.fr">
+    <title lang="fr">Toulouse / Toulon</title>
+    <sub-title lang="fr">Rugby. Top 14. 13e journée.</sub-title>
+    <category lang="fr">Sport</category>
+  </programme>
 </tv>

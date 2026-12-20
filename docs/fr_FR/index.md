@@ -31,7 +31,7 @@ Créez un équipement par besoin (par exemple « Tous les matchs » et « XV de 
 
 - **Seulement si contient** : mots séparés par des virgules, cherchés dans le titre et la description. Exemples : `France`, `Toulouse, Stade Toulousain`, `Six Nations`. Vide : tous les matchs.
 - **Ignorer si contient** : mots séparés par des virgules, cherchés dans le titre. Exemples : `féminine`, `XIII`, `sevens`.
-- **Inclure les rediffusions** : décoché par défaut.
+- **Inclure les rediffusions** : décoché par défaut. Une diffusion est une rediffusion si le guide l'indique, ou si la même affiche a déjà été diffusée dans les 7 jours précédents (par exemple le direct sur France 2 puis la rediffusion sur France 4).
 - **Horizon** : nombre de jours pris en compte (7 par défaut).
 
 ### Chaînes

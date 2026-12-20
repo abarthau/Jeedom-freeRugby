@@ -81,6 +81,8 @@ class freeRugbyGuide {
         if ($competition === '') {
             $competition = 'Rugby';
         }
+        // "14e journée : Nice / Oyonnax" -> "Nice / Oyonnax"
+        $fixture = trim(preg_replace('/^\d+(e|ème|re|ère)\s+journ[ée]e\s*:\s*/iu', '', $fixture));
         return array($competition, $fixture);
     }
 
@@ -133,6 +135,20 @@ class freeRugbyGuide {
         usort($matches, function ($a, $b) {
             return $a['start'] - $b['start'];
         });
+        // The guide rarely flags replays: a fixture already aired in the previous week is a replay
+        $firstAiring = array();
+        foreach ($matches as &$match) {
+            if ($match['fixture'] === '') {
+                continue;
+            }
+            $key = self::lower($match['competition'] . '|' . $match['fixture']);
+            if (isset($firstAiring[$key]) && $match['start'] - $firstAiring[$key] < 7 * 86400) {
+                $match['rerun'] = true;
+            } elseif (!$match['rerun']) {
+                $firstAiring[$key] = $match['start'];
+            }
+        }
+        unset($match);
         return array('channels' => $channels, 'matches' => $matches);
     }
 
